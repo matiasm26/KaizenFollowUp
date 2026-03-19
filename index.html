@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arrimaq - Kaizen Follow-up 2025-2026</title>
+  <link rel="icon" href="favicon/TPS.png" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div class="page">
+    <header class="header">
+      <h1>KAIZEN Dashboard – Chile</h1>
+      <p>Arrimaq | Follow-up 2025–2026</p>
+    </header>
+
+    <div class="dashboard-container">
+      <div id="loader" class="loader">
+        Loading dashboard...
+      </div>
+
+      <iframe
+        id="powerbi-frame"
+        title="Kaizen Follow-up 2025-2026"
+        src="https://app.powerbi.com/view?r=eyJrIjoiYWZhOTY2ZDYtMTFmOS00MGM5LTgzM2QtY2IzMGJkOTBhMzNiIiwidCI6IjA1ODg2OTU4LTFlYTYtNDQzMC05NzhmLTBlYTc5ZDQwYjZlOSJ9"
+        frameborder="0"
+        allowfullscreen="true">
+      </iframe>
+    </div>
+  </div>
+
+  <script>
+    const iframe = document.getElementById("powerbi-frame");
+    const loader = document.getElementById("loader");
+
+    iframe.addEventListener("load", () => {
+      loader.style.display = "none";
+      iframe.style.visibility = "visible";
+    });
+  </script>
+
+</body>
+</html>
